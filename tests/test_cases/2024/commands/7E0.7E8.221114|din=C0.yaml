@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221114|din=C0
+test_cases:
+- expected_values:
+    TITAN_FLI_1114: 21.96078
+  response: '7E80462111438'
+- expected_values:
+    TITAN_FLI_1114: 23.13725
+  response: 7E8046211143B
+- expected_values:
+    TITAN_FLI_1114: 23.52941
+  response: 7E8046211143C
+- expected_values:
+    TITAN_FLI_1114: 23.92157
+  response: 7E8046211143D
+- expected_values:
+    TITAN_FLI_1114: 24.70588
+  response: 7E8046211143F

@@ -55,8 +55,8 @@ supported_commands_by_ecu:
   - 7E0.7E8.221111|din=C0,dout=81:NI_FUEL_T2
   - 7E0.7E8.221114|din=C0,dout=81:NI_FLI
   - 7E0.7E8.221115|din=C0,dout=81:NI_EVAP_P
-  - 7E0.7E8.221117
   - 7E0.7E8.221117|din=C0,dout=81:NI_LOAD
+  - 7E0.7E8.221117|din=C0,dout=81:TITAN_LOAD_1117
   - 7E0.7E8.22111A|din=C0,dout=81:NI_O2S12
   - 7E0.7E8.221123|din=C0,dout=81:NI_STFT1
   - 7E0.7E8.221125|din=C0,dout=81:NI_LTFT1
