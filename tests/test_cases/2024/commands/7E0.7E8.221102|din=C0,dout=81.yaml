@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221102|din=C0,dout=81
+test_cases:
+- expected_values:
+    TITAN_7E0_1102_RAW: 0
+  response: '7E80462110200'
+- expected_values:
+    TITAN_7E0_1102_RAW: 57
+  response: '7E80462110239'
+- expected_values:
+    TITAN_7E0_1102_RAW: 60
+  response: 7E8046211023C

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22111F|din=C0
+test_cases:
+- expected_values:
+    TITAN_VARIABLE_VLV_TIM_OIL_T: 12
+  response: 7E80462111F3E
+- expected_values:
+    TITAN_VARIABLE_VLV_TIM_OIL_T: 91
+  response: 7E80462111F8D
