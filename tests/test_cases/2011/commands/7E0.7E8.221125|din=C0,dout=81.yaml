@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     TITAN_LTFT_B1_1125: -2
   response: '7E80462112562'
+- expected_values:
+    TITAN_LTFT_B1_1125: 0
+  response: '7E80462112564'

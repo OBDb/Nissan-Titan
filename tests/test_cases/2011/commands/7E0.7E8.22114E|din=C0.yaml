@@ -4,29 +4,5 @@ test_cases:
     TITAN_AF_ALPHA_B1: 42.35294
   response: 7E80462114E6C
 - expected_values:
-    TITAN_AF_ALPHA_B1: 42.7451
-  response: 7E80462114E6D
-- expected_values:
-    TITAN_AF_ALPHA_B1: 43.13725
-  response: 7E80462114E6E
-- expected_values:
-    TITAN_AF_ALPHA_B1: 43.92157
-  response: 7E80462114E70
-- expected_values:
-    TITAN_AF_ALPHA_B1: 44.31373
-  response: 7E80462114E71
-- expected_values:
-    TITAN_AF_ALPHA_B1: 44.70588
-  response: 7E80462114E72
-- expected_values:
-    TITAN_AF_ALPHA_B1: 45.09804
-  response: 7E80462114E73
-- expected_values:
-    TITAN_AF_ALPHA_B1: 45.4902
-  response: 7E80462114E74
-- expected_values:
-    TITAN_AF_ALPHA_B1: 45.88235
-  response: 7E80462114E75
-- expected_values:
-    TITAN_AF_ALPHA_B1: 46.66667
-  response: 7E80462114E77
+    TITAN_AF_ALPHA_B1: 49.80392
+  response: 7E80462114E7F
