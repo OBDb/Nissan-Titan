@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221125|din=C0,dout=81
+test_cases:
+- expected_values:
+    TITAN_LTFT_B1_1125: -7
+  response: 7E8046211255D
+- expected_values:
+    TITAN_LTFT_B1_1125: -4
+  response: '7E80462112560'
+- expected_values:
+    TITAN_LTFT_B1_1125: -2
+  response: '7E80462112562'

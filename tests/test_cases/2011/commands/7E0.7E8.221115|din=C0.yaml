@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221115|din=C0
+test_cases:
+- expected_values:
+    TITAN_EVAP_P_SNS_V: 4.08
+  response: 7E804621115CC
+- expected_values:
+    TITAN_EVAP_P_SNS_V: 4.1
+  response: 7E804621115CD
+- expected_values:
+    TITAN_EVAP_P_SNS_V: 4.12
+  response: 7E804621115CE

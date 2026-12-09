@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221178|din=C0
+test_cases:
+- expected_values:
+    TITAN_FAN_DUTY: 0
+  response: '7E80462117800'

@@ -1,0 +1,11 @@
+command_id: 740.760.221208|fc=1
+test_cases:
+- expected_values:
+    TITAN_ABS_STEER_ANG: 0.5
+  response: '760056212080005'
+- expected_values:
+    TITAN_ABS_STEER_ANG: -51.5
+  response: 76005621208FDFD
+- expected_values:
+    TITAN_ABS_STEER_ANG: -4
+  response: 76005621208FFD8
