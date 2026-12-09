@@ -1,4 +1,4 @@
-command_id: 743.763.220E26|fc=1
+command_id: 743.763.220E26|fc=1,f=2016-;-2003
 test_cases:
 - expected_values:
     TITAN_TP_FL: null
@@ -7,5 +7,5 @@ test_cases:
     TITAN_TP_FL: 32.5
   response: '76304620E2641'
 - expected_values:
-    TITAN_TP_FL: 42
-  response: '76304620E2654'
+    TITAN_TP_FL: 39.5
+  response: 76304620E264F
