@@ -4,5 +4,5 @@ test_cases:
     TITAN_IAT_1106: 23
   response: '7E80462110649'
 - expected_values:
-    TITAN_IAT_1106: 36
-  response: '7E80462110656'
+    TITAN_IAT_1106: 42
+  response: 7E8046211065C

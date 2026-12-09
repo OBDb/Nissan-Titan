@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     TITAN_ECT_1101: 87
   response: '7E80462110189'
+- expected_values:
+    TITAN_ECT_1101: 88
+  response: 7E8046211018A

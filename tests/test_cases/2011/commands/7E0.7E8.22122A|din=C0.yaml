@@ -10,5 +10,8 @@ test_cases:
     TITAN_CRUISE_SET_VSS: 35.49375
   response: 7E80562122A0277
 - expected_values:
+    TITAN_CRUISE_SET_VSS: 44.04375
+  response: 7E80562122A030F
+- expected_values:
     TITAN_CRUISE_SET_VSS: 55.9125
   response: 7E80562122A03E2

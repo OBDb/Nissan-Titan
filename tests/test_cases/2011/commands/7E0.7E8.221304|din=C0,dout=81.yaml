@@ -1,6 +1,10 @@
 command_id: 7E0.7E8.221304|din=C0,dout=81
 test_cases:
 - expected_values:
+    TITAN_COMPUTER_AFTER_IGNITION: 0
+    TITAN_HEATER_FAN_SWITCH: 0
+  response: '7E8056213042090'
+- expected_values:
     TITAN_COMPUTER_AFTER_IGNITION: 1
     TITAN_HEATER_FAN_SWITCH: 1
   response: 7E805621304B090
