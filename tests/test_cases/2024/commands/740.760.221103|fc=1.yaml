@@ -1,0 +1,8 @@
+command_id: 740.760.221103|fc=1
+test_cases:
+- expected_values:
+    TITAN_ABS_FR_VSS: 0
+  response: '7600462110300'
+- expected_values:
+    TITAN_ABS_FR_VSS: 126
+  response: 760046211037E

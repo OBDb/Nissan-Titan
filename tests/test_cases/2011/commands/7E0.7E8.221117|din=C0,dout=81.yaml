@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221117|din=C0,dout=81
+test_cases:
+- expected_values:
+    TITAN_LOAD_1117: 21.56863
+  response: '7E80462111737'
+- expected_values:
+    TITAN_LOAD_1117: 50.98039
+  response: '7E80462111782'

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22117B|din=C0
+test_cases:
+- expected_values:
+    TITAN_ALT_DUTY: 43.5
+  response: 7E80462117B57
+- expected_values:
+    TITAN_ALT_DUTY: 44.5
+  response: 7E80462117B59
+- expected_values:
+    TITAN_ALT_DUTY: 45
+  response: 7E80462117B5A

@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221103|din=C0,dout=81
+test_cases:
+- expected_values:
+    TITAN_VPWR_ECM: 12.8
+  response: 7E804621103A0
+- expected_values:
+    TITAN_VPWR_ECM: 12.88
+  response: 7E804621103A1
+- expected_values:
+    TITAN_VPWR_ECM: 12.96
+  response: 7E804621103A2
+- expected_values:
+    TITAN_VPWR_ECM: 13.04
+  response: 7E804621103A3
+- expected_values:
+    TITAN_VPWR_ECM: 13.12
+  response: 7E804621103A4

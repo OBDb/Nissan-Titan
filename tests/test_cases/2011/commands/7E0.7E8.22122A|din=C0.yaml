@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22122A|din=C0
+test_cases:
+- expected_values:
+    TITAN_CRUISE_SET_VSS: 29.98125
+  response: 7E80562122A0215
+- expected_values:
+    TITAN_CRUISE_SET_VSS: 32.00625
+  response: 7E80562122A0239
+- expected_values:
+    TITAN_CRUISE_SET_VSS: 35.49375
+  response: 7E80562122A0277
+- expected_values:
+    TITAN_CRUISE_SET_VSS: 55.9125
+  response: 7E80562122A03E2

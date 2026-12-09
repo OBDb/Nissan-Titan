@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22111A|din=C0,dout=81
+test_cases:
+- expected_values:
+    TITAN_DOWNSTREAM_OXYGEN_SNS_V: 0.31
+  response: 7E80462111A1F
+- expected_values:
+    TITAN_DOWNSTREAM_OXYGEN_SNS_V: 0.79
+  response: 7E80462111A4F

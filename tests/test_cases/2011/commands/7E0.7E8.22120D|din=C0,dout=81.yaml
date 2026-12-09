@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.22120D|din=C0,dout=81
+test_cases:
+- expected_values:
+    TITAN_PEDAL_POTENTIOMETER_TRACK_1_V: 0.885
+  response: 7E80562120D00B1
+- expected_values:
+    TITAN_PEDAL_POTENTIOMETER_TRACK_1_V: 0.89
+  response: 7E80562120D00B2
+- expected_values:
+    TITAN_PEDAL_POTENTIOMETER_TRACK_1_V: 1.01
+  response: 7E80562120D00CA
+- expected_values:
+    TITAN_PEDAL_POTENTIOMETER_TRACK_1_V: 1.165
+  response: 7E80562120D00E9
+- expected_values:
+    TITAN_PEDAL_POTENTIOMETER_TRACK_1_V: 1.22
+  response: 7E80562120D00F4
+- expected_values:
+    TITAN_PEDAL_POTENTIOMETER_TRACK_1_V: 1.245
+  response: 7E80562120D00F9
+- expected_values:
+    TITAN_PEDAL_POTENTIOMETER_TRACK_1_V: 1.395
+  response: 7E80562120D0117
+- expected_values:
+    TITAN_PEDAL_POTENTIOMETER_TRACK_1_V: 1.55
+  response: 7E80562120D0136
