@@ -4,5 +4,5 @@ test_cases:
     TITAN_ABS_FL_VSS: 0
   response: '7600462110200'
 - expected_values:
-    TITAN_ABS_FL_VSS: 128
-  response: '7600462110280'
+    TITAN_ABS_FL_VSS: 129
+  response: '7600462110281'

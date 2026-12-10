@@ -4,8 +4,8 @@ test_cases:
     TITAN_ABS_STEER_ANG: 0.1
   response: '760056212080001'
 - expected_values:
-    TITAN_ABS_STEER_ANG: -7.5
-  response: 76005621208FFB5
+    TITAN_ABS_STEER_ANG: -8.6
+  response: 76005621208FFAA
 - expected_values:
     TITAN_ABS_STEER_ANG: -0.1
   response: 76005621208FFFF
