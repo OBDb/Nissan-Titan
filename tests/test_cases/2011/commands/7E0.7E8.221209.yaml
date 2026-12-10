@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221209
+test_cases:
+- expected_values:
+    TITAN_MAF: 7.65
+  response: 7E80562120902FD
+- expected_values:
+    TITAN_MAF: 9.22
+  response: 7E805621209039A
