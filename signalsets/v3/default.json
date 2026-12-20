@@ -152,7 +152,7 @@
   "signals": [
     {"id": "TITAN_DOWNSTREAM_OXYGEN_SNS_V", "path": "Battery", "fmt": { "len": 8, "max": 2.55, "div": 100, "unit": "volts" }, "name": "Downstream oxygen sensor voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "cmd": {"22": "111F"}, "freq": 5, "dbgfilter": { "to": 2010, "years": [2012, 2013, 2014, 2015, 2016, 2017, 2022, 2023] },
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "cmd": {"22": "111F"}, "freq": 5, "dbgfilter": { "to": 2010, "years": [2013, 2014, 2015, 2016, 2017, 2022, 2023] },
   "signals": [
     {"id": "TITAN_VARIABLE_VLV_TIM_OIL_T", "path": "Engine", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Variable valve timing oil temperature"}
   ]},
@@ -216,7 +216,7 @@
   "signals": [
     {"id": "TITAN_AF_ALPHA_B1", "path": "Fuel", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Air-fuel alpha, bank 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "C0", "cmd": {"22": "1178"}, "freq": 5, "dbgfilter": { "to": 2010, "years": [2012, 2013, 2014, 2015, 2016, 2017, 2022, 2023] },
+{ "hdr": "7E0", "rax": "7E8", "din": "C0", "cmd": {"22": "1178"}, "freq": 5, "dbgfilter": { "to": 2010, "years": [2013, 2014, 2015, 2016, 2017, 2022, 2023] },
   "signals": [
     {"id": "TITAN_FAN_DUTY", "path": "Engine", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Cooling fan duty"}
   ]},
