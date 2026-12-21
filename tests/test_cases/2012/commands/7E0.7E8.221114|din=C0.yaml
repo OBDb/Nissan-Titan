@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     TITAN_FLI_1114: 25.09804
   response: '7E80462111440'
+- expected_values:
+    TITAN_FLI_1114: 28.62745
+  response: '7E80462111449'

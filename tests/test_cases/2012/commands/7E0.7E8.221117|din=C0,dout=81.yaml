@@ -10,5 +10,8 @@ test_cases:
     TITAN_LOAD_1117: 23.92157
   response: 7E8046211173D
 - expected_values:
+    TITAN_LOAD_1117: 25.4902
+  response: '7E80462111741'
+- expected_values:
     TITAN_LOAD_1117: 29.41176
   response: 7E8046211174B
