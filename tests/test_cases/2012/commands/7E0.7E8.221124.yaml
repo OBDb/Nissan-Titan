@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221124
+test_cases:
+- expected_values:
+    TITAN_F_RAT_ADJ_B2: -8
+  response: 7E8046211245C
+- expected_values:
+    TITAN_F_RAT_ADJ_B2: -3
+  response: '7E80462112461'
+- expected_values:
+    TITAN_F_RAT_ADJ_B2: -1
+  response: '7E80462112463'
+- expected_values:
+    TITAN_F_RAT_ADJ_B2: 0
+  response: '7E80462112464'
+- expected_values:
+    TITAN_F_RAT_ADJ_B2: 1
+  response: '7E80462112465'
+- expected_values:
+    TITAN_F_RAT_ADJ_B2: 2
+  response: '7E80462112466'
+- expected_values:
+    TITAN_F_RAT_ADJ_B2: 3
+  response: '7E80462112467'
+- expected_values:
+    TITAN_F_RAT_ADJ_B2: 4
+  response: '7E80462112468'

@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.221139
+test_cases:
+- expected_values:
+    TITAN_CAM_VLV_DUTY_B2: 0
+  response: '7E80462113900'
+- expected_values:
+    TITAN_CAM_VLV_DUTY_B2: 31.64062
+  response: '7E80462113951'
+- expected_values:
+    TITAN_CAM_VLV_DUTY_B2: 32.03125
+  response: '7E80462113952'
+- expected_values:
+    TITAN_CAM_VLV_DUTY_B2: 32.42188
+  response: '7E80462113953'
+- expected_values:
+    TITAN_CAM_VLV_DUTY_B2: 32.8125
+  response: '7E80462113954'
+- expected_values:
+    TITAN_CAM_VLV_DUTY_B2: 33.20312
+  response: '7E80462113955'
+- expected_values:
+    TITAN_CAM_VLV_DUTY_B2: 33.98438
+  response: '7E80462113957'
+- expected_values:
+    TITAN_CAM_VLV_DUTY_B2: 34.375
+  response: '7E80462113958'
+- expected_values:
+    TITAN_CAM_VLV_DUTY_B2: 35.15625
+  response: 7E8046211395A
+- expected_values:
+    TITAN_CAM_VLV_DUTY_B2: 36.71875
+  response: 7E8046211395E

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22113C
+test_cases:
+- expected_values:
+    TITAN_IGN_ADVANCE: 93
+  response: 7E80462113C13
+- expected_values:
+    TITAN_IGN_ADVANCE: 45
+  response: 7E80462113C43

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221225
+test_cases:
+- expected_values:
+    TITAN_UP_OXYGEN_SENS_V: 1.325
+  response: '7E8056212250109'
+- expected_values:
+    TITAN_UP_OXYGEN_SENS_V: 5.06
+  response: 7E80562122503F4
