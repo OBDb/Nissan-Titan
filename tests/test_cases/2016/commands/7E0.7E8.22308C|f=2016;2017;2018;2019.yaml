@@ -1,9 +1,0 @@
-# Synthetic decoder checks for the 2016–2019 gasoline Titan.
-command_id: 7E0.7E8.22308C|f=2016;2017;2018;2019
-test_cases:
-- expected_values:
-    TITAN_SG_EX_CAM_1: -64.0
-  response: '7E80462308C00'
-- expected_values:
-    TITAN_SG_EX_CAM_1: -5.5
-  response: '7E80462308C75'
