@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221248|f=2016-,din=C0,dout=81
+test_cases:
+- expected_values:
+    TITAN_FUEL_P: 1704.352
+  response: 7E80562124896A0
+- expected_values:
+    TITAN_FUEL_P: 1719.822
+  response: 7E80562124897FE
+- expected_values:
+    TITAN_FUEL_P: 1742.5408
+  response: 7E8056212489A00
+- expected_values:
+    TITAN_FUEL_P: 1754.1212
+  response: 7E8056212489B06
